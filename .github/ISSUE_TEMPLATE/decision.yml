@@ -1,0 +1,16 @@
+name: Architecture decision
+description: Record options and tradeoffs
+body:
+  - type: markdown
+    attributes:
+      value: "Never include secrets, PII or production payloads. Security reports follow SECURITY.md."
+  - type: textarea
+    id: detail
+    attributes:
+      label: Problem, options, evidence, recommendation and acceptance
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence and limitations

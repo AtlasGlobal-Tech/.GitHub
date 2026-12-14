@@ -1,0 +1,16 @@
+name: Bug report
+description: Reproduce with synthetic data
+body:
+  - type: markdown
+    attributes:
+      value: "Never include secrets, PII or production payloads. Security reports follow SECURITY.md."
+  - type: textarea
+    id: detail
+    attributes:
+      label: Expected and observed behavior, revision and reproduction
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sanitized evidence and limitations
