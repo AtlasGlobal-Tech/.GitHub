@@ -13,7 +13,7 @@ Start with the [manifesto](MANIFESTO.md), [governance](docs/GOVERNANCE.md), [eco
 | [atlaswallet-core](https://github.com/AtlasGlobal-Tech/atlaswallet-core) | Watch-only primitives and external-signing boundary (private) |
 | [checkout-multi-brand](https://github.com/AtlasGlobal-Tech/checkout-multi-brand) | Multi-brand sandbox checkout presentation |
 | [atlascore-landingpage](https://github.com/AtlasGlobal-Tech/atlascore-landingpage) | Institutional website |
-| [atlascore-console](https://github.com/AtlasGlobal-Tech/atlascore-console) | Private operational cockpit, specification stage |
+| [atlascore-console](https://github.com/AtlasGlobal-Tech/atlascore-console) | Private operational cockpit, synthetic read-only demo |
 | [atlascore-docs](https://github.com/AtlasGlobal-Tech/atlascore-docs) | Architecture, decisions, schemas, delivery criteria and technical evidence |
 | .GitHub | Public institutional governance and organization profile |
 
