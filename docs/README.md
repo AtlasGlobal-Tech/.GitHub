@@ -1,8 +1,9 @@
-# Documentation
+# Public governance documentation
+- [Manifesto](../MANIFESTO.md)
+- [Ecosystem](ECOSYSTEM.md)
+- [Governance](GOVERNANCE.md)
+- [Roadmap](ROADMAP.md)
+- [Realignment](REALIGNMENT.md)
+- [Technical Bible](https://github.com/AtlasGlobal-Tech/atlascore-docs)
 
-- [ECOSYSTEM](ECOSYSTEM.md)
-- [GOVERNANCE](GOVERNANCE.md)
-- [REALIGNMENT](REALIGNMENT.md)
-- [ROADMAP](ROADMAP.md)
-- [RECONSTRUCTION](RECONSTRUCTION.md)
-- [REFERENCES](REFERENCES.md)
+Historical evidence: [Reconstruction](RECONSTRUCTION.md), [Delivery](DELIVERY.md), [References](REFERENCES.md). Historical facts describe the revision and scope assessed, not present runtime capabilities.

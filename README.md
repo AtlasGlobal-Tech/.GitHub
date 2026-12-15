@@ -1,16 +1,22 @@
-# AtlasGlobal-Tech · Organization handbook
+# AtlasGlobal-Tech · Institutional manifesto
+**AtlasCore — Private AI-Native Infrastructure** · Architecture baseline 1.0 · 15 December 2026
 
-Technical foundations for modular payment orchestration, watch-only boundaries and multi-brand interfaces.
+AtlasCore develops modular software for data-stream orchestration, deterministic operations, watch-only telemetry, and policy-bound agentic workflows. Payment orchestration is its first intended application vertical; the architecture is not limited to payments.
 
-Start with the [public profile](profile/README.md), [ecosystem](docs/ECOSYSTEM.md), [governance](docs/GOVERNANCE.md), [roadmap](docs/ROADMAP.md) and [realignment agenda](docs/REALIGNMENT.md).
+![AtlasCore architectural map](assets/atlascore-manifesto.svg)
 
-| Repository | Responsibility | Baseline |
-| --- | --- | --- |
-| [atlascore-engine](https://github.com/AtlasGlobal-Tech/atlascore-engine) | API, events, allocation journal and audit | Private · BRL sandbox |
-| [atlaswallet-core](https://github.com/AtlasGlobal-Tech/atlaswallet-core) | Watch-only metadata and intent boundary | Private · primitives |
-| [checkout-multi-brand](https://github.com/AtlasGlobal-Tech/checkout-multi-brand) | Opaque session presentation | Public · sandbox |
-| [atlascore-landingpage](https://github.com/AtlasGlobal-Tech/atlascore-landingpage) | Technical product presentation | Public · static |
+Start with the [manifesto](MANIFESTO.md), [governance](docs/GOVERNANCE.md), [ecosystem](docs/ECOSYSTEM.md), [roadmap](docs/ROADMAP.md) and [canonical technical documentation](https://github.com/AtlasGlobal-Tech/atlascore-docs).
 
-Private links require access. Existing `.GitHub` name/history are retained; GitHub URLs are case-insensitive. Profile belongs in profile/README.md. Community defaults cover contributions, security, support, conduct and issue/PR templates. CODEOWNERS and workflows are copied to product repos because they are not inherited defaults.
+| Repository | Responsibility |
+|---|---|
+| [atlascore-engine](https://github.com/AtlasGlobal-Tech/atlascore-engine) | Deterministic engine, BRAIN, policy evaluation and journal (private) |
+| [atlaswallet-core](https://github.com/AtlasGlobal-Tech/atlaswallet-core) | Watch-only primitives and external-signing boundary (private) |
+| [checkout-multi-brand](https://github.com/AtlasGlobal-Tech/checkout-multi-brand) | Multi-brand sandbox checkout presentation |
+| [atlascore-landingpage](https://github.com/AtlasGlobal-Tech/atlascore-landingpage) | Institutional website |
+| [atlascore-console](https://github.com/AtlasGlobal-Tech/atlascore-console) | Private operational cockpit, specification stage |
+| [atlascore-docs](https://github.com/AtlasGlobal-Tech/atlascore-docs) | Architecture, decisions, schemas, delivery criteria and technical evidence |
+| .GitHub | Public institutional governance and organization profile |
 
-No live service, payment acceptance or legal classification is established by these files.
+**Status:** development foundation. Payment engine is BRL sandbox only; BRAIN extension is pending merge; wallet network connectors and agent execution are not implemented. The roadmap is not a representation of live services, licensing, independent audit, or contractual partnership.
+
+Historical reconstruction documents are retained as evidence of the original baseline. Where they conflict with architecture 1.0, use the current manifesto and ratified decisions in atlascore-docs. Private links require access. See [security](SECURITY.md) and [contributing](CONTRIBUTING.md).

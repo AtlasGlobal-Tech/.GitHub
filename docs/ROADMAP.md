@@ -1,12 +1,13 @@
-# Roadmap and acceptance
+# Roadmap v1.0
+The authoritative mission matrix, pilot acceptance criteria and evidence are maintained in [atlascore-docs](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/delivery/ROADMAP.md).
 
-| Phase | Deliverable | Acceptance |
-| --- | --- | --- |
-| 0 | Reconstructed repos/docs/bounded sandbox | Review source, tests and limitations |
-| 1 | Product and operational alignment | Decisions R01–R12 prioritized with owner |
-| 2 | Actual provider sandbox | Recoverable creation, signatures, retries, reconciliation and fixtures |
-| 3 | Wallet/asset adapters if required | Testnet vectors, precision and signer controls |
-| 4 | Staging | TLS, quotas, least-privilege DB, backup/restore and monitoring |
-| 5 | Controlled live release | One approved merchant/brand/rail, evidence and rollback |
+| Phase | Outcome |
+|---|---|
+| 0 | Ratified architecture and technical documentation |
+| 1 | BRAIN review, isolated sandbox runtime, Console demo and client contract |
+| 2 | First payment sandbox lifecycle and recoverable adapter |
+| 3 | Watch-only testnet telemetry and bounded agent operations |
+| 4 | Staging security, reconciliation, restore and incident evidence |
+| 5 | Separate controlled live authorization, if all gates pass |
 
-Documents do not satisfy gates by existing. Record revision, evidence and accountable owner. No launch date, revenue, settlement promise or SLA is established.
+No launch date, SLA, live provider or commercial agreement is implied. Documents do not complete gates.

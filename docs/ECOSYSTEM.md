@@ -1,25 +1,16 @@
-# Ecosystem and domains
-
-| Layer | Intended identity/domain | Responsibility | Current state |
-| --- | --- | --- | --- |
-| Core | AtlasCore · atlascore.digital | API, events, journal and reconciliation contracts | BRL sandbox |
-| Core endpoints | api.atlascore.digital / hooks.atlascore.digital | API and event ingress | Proposed; DNS/TLS not verified |
-| Wallet | AtlasWallet · atlaswallet.org / vault.atlaswallet.org | Public references and external-signing boundary | Metadata primitives |
-| Brands | pagarpix.org, pixbrasil.org, nexpay.digital, atlaspay.world | Session presentation | Allowlisted slugs; hosting unconfigured |
-
-Domains reproduce blueprint intent, not proof of ownership or live services.
+# Ecosystem v1.0
+AtlasCore (AtlasCore.Digital) is shared technology infrastructure. The Engine and BRAIN are complementary modules of the private core; AtlasWallet is a specialized watch-only boundary. Client applications are external consumers via scoped APIs, never internal core modules by affiliation. Checkout is a reusable session interface; Console is private human oversight. API and webhook domains and runtime topology are targets, not verified DNS or deployments.
 
 ```mermaid
-flowchart TD
-  C["Multi-brand checkout"] -->|"Session capability"| E["AtlasCore API"]
-  M["Authenticated merchant"] -->|"Tenant credential"| E
-  P["Provider account"] -->|"Signed events"| E
-  E --> D["PostgreSQL and audit"]
-  E -. "Future reference contract" .-> W["AtlasWallet boundary"]
+flowchart LR
+  C["Client applications"] --> E["AtlasCore Engine"]
+  P["Authorized external providers"] <--> E
+  U["Payer"] --> K["Checkout"] --> E
+  E -. "async domain events" .-> B["BRAIN"]
+  W["AtlasWallet"] -. "observations" .-> B
+  B -.-> H["Agents"]
+  H -. "proposals" .-> G["Policies / future executor"]
+  G -. "authorized requests" .-> E
+  O["Human console"] -.-> G
 ```
-
-Brand selects presentation; authentication establishes tenant. Provider account scopes event resolution/deduplication.
-
-Multi-asset/multi-rail is strategic direction. DePix, Liquid assets, BTC, stablecoins, EUR, conversion and settlement are not implemented. Baseline uses BRL minor units only.
-
-No merger with existing XPAY, MBWAY.PRO or PixBrasil repositories is assumed. Map tenant/store/license contracts, ownership and migration before connecting those systems.
+Dashed links describe target integration. Current Engine: BRL sandbox only. No payable PIX, live rail, settlement or wallet chain adapter. No presumption of client migration. Domain, client and deployment details are governed by the [technical documentation](https://github.com/AtlasGlobal-Tech/atlascore-docs).

@@ -1,16 +1,6 @@
-# Governance and publication boundaries
+# Governance v1.0
+The [manifesto](../MANIFESTO.md) defines institutional principles. The [architecture Bible](https://github.com/AtlasGlobal-Tech/atlascore-docs) holds approved architecture decisions, schemas, cross-repository delivery criteria and evidence. Software repositories hold executable contracts and tests. This division supersedes the initial reconstruction handbook where inconsistent; historical documents remain historical.
 
-The project owner confirms product scope, live services, commercial relationships, budgets and release. Engineering prepares code, documentation and evidence. Repository files do not create a legal entity, partner agreement, certification or operational approval.
+Every change needs a scoped issue, branch/owner, reproducible tests, PR and rollback. Cross-repository changes need a decision record. Security boundaries, custody, real provider access and live release require explicit approval. Agents cannot grant their own privileges. Affiliated client applications follow the same onboarding rules as external applications.
 
-| Action | Scope |
-| --- | --- |
-| Research, inspect, draft, synthetic tests | Autonomous within task |
-| Reversible source changes | Scoped task authorization and reviewable commits |
-| Live DB, provider routing, keys and funds | Explicit operational authorization and release evidence |
-| AI financial execution | Disabled until scoped policy and durable human approval exist |
-
-Public: sanitized architecture, contracts, community policies, presentation source. Private: engine assessment, implementation and operating details. Secrets and real PII belong in neither.
-
-Main holds the reconstruction baseline, not a production release. Branch protection, required reviews, private reporting, visibility and domains need independent verification. CODEOWNERS is not enforcement without GitHub settings. Workflows are read-only and do not deploy.
-
-Licensing/attribution remain an owner decision; rights reserved until resolved.
+Public classification: sanitized documentation, examples, diagrams and non-sensitive evidence. Private classification: production configuration, credentials, customer data, wallet references, negotiated contracts, corporate evidence and incident details. Review public claims against actual implementation. No audit certification or licensing is implied.

@@ -1,18 +1,13 @@
 # AtlasGlobal-Tech
+### AtlasCore · Private AI-Native Infrastructure
+Software foundations for deterministic operations, data orchestration, watch-only telemetry and policy-bound agents.
 
-**Modular infrastructure. Clear boundaries. Traceable operations.**
+![AtlasCore architecture](../assets/atlascore-manifesto.svg)
 
-We develop foundations that connect payment experiences, event processing and watch-only wallet interfaces.
+**Our principles:** deterministic state, tenant isolation, provider-independent contracts, external signing boundaries, accountable automation and evidence-driven releases.
 
-**AtlasCore** — authenticated APIs, account-scoped events, idempotent processing and traceable monetary allocations.
+- [Institutional manifesto](https://github.com/AtlasGlobal-Tech/.GitHub/blob/main/MANIFESTO.md)
+- [Architecture and technical documentation](https://github.com/AtlasGlobal-Tech/atlascore-docs)
+- [Institutional website source](https://github.com/AtlasGlobal-Tech/atlascore-landingpage)
 
-**AtlasWallet** — a watch-only boundary designed to separate server-side services from customer signing keys.
-
-**Multi-brand experiences** — reusable checkout and product interfaces connected through explicit contracts.
-
-- [Organization handbook](https://github.com/AtlasGlobal-Tech/.GitHub)
-- [Checkout foundation](https://github.com/AtlasGlobal-Tech/checkout-multi-brand)
-- [AtlasCore presentation](https://github.com/AtlasGlobal-Tech/atlascore-landingpage)
-- [Architecture and repository map](https://github.com/AtlasGlobal-Tech/.GitHub/blob/main/docs/ECOSYSTEM.md)
-
-Current stage: **engineering foundation / sandbox**. Real provider integrations, chain adapters, hosting and operational validation remain separate milestones. Technical separation alone does not establish regulatory or custodial classification.
+Current foundation: sandbox software; not a live financial service. Planned functions are not claims of operational availability, authorization or independent certification.
