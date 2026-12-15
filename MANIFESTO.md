@@ -12,7 +12,7 @@ AtlasCore is an AI-native software infrastructure for reliable operational data,
 5. **Security and resilience.** Separate environments, least privilege, authenticated provider events, idempotency, recovery, monitoring and tested restore. Failure of intelligence modules must not block deterministic operations.
 6. **Integrity of evidence.** Distinguish payment confirmation, settlement, reconciliation, allocations, revenue and treasury. A journal entry or on-chain observation alone is not proof of entitlement, fund movement or revenue.
 7. **Truthful communication.** Describe actual and intended capabilities distinctly. Corporate structure, licenses, custody classification, KYB, settlement terms and service levels require separate verifiable evidence. No claim of certification or authorized financial service follows from this manifesto.
-8. **Accountability.** Human operators supervise changes through a private console; owners approve material decisions and live release. No secrets or customer records in Git.
+8. **Accountability.** Human operators are intended to supervise changes through a private console; owners approve material decisions and live release. No secrets or customer records in Git.
 
 ## Product boundaries
 | Product | Function | Current maturity |
@@ -21,7 +21,7 @@ AtlasCore is an AI-native software infrastructure for reliable operational data,
 | AtlasCore BRAIN | Streams, structured memory, policy decisions | Tested development PR, unmerged at baseline |
 | AtlasWallet | Public-reference primitives, future network observation and external signing | Primitive library |
 | Checkout | Presentation of authorized sessions | Sandbox viewer |
-| Console | Private oversight and approval UX | Specification |
+| Console | Private oversight and approval UX | Synthetic read-only demo; authentication and live integrations pending |
 | Institutional site | Public communication | Static site deployment |
 
 ## Operating model
