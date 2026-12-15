@@ -5,7 +5,7 @@ AtlasCore develops modular software for data-stream orchestration, deterministic
 
 ![AtlasCore architectural map](assets/atlascore-manifesto.svg)
 
-Start with the [manifesto](MANIFESTO.md), [governance](docs/GOVERNANCE.md), [ecosystem](docs/ECOSYSTEM.md), [roadmap](docs/ROADMAP.md) and [canonical technical documentation](https://github.com/AtlasGlobal-Tech/atlascore-docs).
+Start with the [manifesto](MANIFESTO.md), [partner and auditor review guide](AUDIT-AND-PARTNERS.md), [governance](docs/GOVERNANCE.md), [ecosystem](docs/ECOSYSTEM.md), [roadmap](docs/ROADMAP.md) and [canonical technical documentation](https://github.com/AtlasGlobal-Tech/atlascore-docs).
 
 | Repository | Responsibility |
 |---|---|
