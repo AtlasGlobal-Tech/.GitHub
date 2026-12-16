@@ -2,7 +2,7 @@
 **Version 1.0 · 15 December 2026 · public, non-confidential.** This document is a review aid, not an audit opinion, regulatory assessment, or assurance certificate.
 
 ## 1. Scope and service boundaries
-AtlasCore is an AI-native software infrastructure under development. The deterministic Engine currently simulates BRL payment lifecycles. BRAIN and policy decisions have a tested development increment; wallet references, checkout and Console are bounded foundations. No live payment, settlement, custody, signing, conversion, agent financial execution, or service-level commitment is established by these repositories. A client uses scoped interfaces rather than internal database access, and independently owns its commercial product and obligations.
+AtlasCore is an AI-native software infrastructure under development. The deterministic Engine currently simulates BRL payment lifecycles. BRAIN and policy decisions have a merged, CI-tested sandbox increment; wallet references, checkout and Console are bounded foundations. No live payment, settlement, custody, signing, conversion, agent financial execution, or service-level commitment is established by these repositories. A client uses scoped interfaces rather than internal database access, and independently owns its commercial product and obligations.
 
 ## 2. Architecture and responsibility
 See [manifesto](MANIFESTO.md) and [ecosystem map](docs/ECOSYSTEM.md). The intended data flow is client request → authenticated Engine → authorized rail; validated domain events asynchronously reach BRAIN. Watch-only network observations are separately sourced. Agent proposals pass a policy boundary and a future executor. Human approval and external signing are distinct. The actual funds flow, legal entity roles and permissions must be verified separately for each contracted rail.
@@ -15,7 +15,7 @@ See [manifesto](MANIFESTO.md) and [ecosystem map](docs/ECOSYSTEM.md). The intend
 | Data security | Minimization design, hashed keys, public/sensitive separation | Data inventory, retention, access grants, encryption, backup/restore and incident evidence |
 | Ledger | Synthetic minor-unit allocation and reversal | Accounting review, real fees, settlement proof, reconciliation, exception handling |
 | Wallet | Public reference boundary and synthetic tests | Network/asset verification, signing-control review, independent test vectors |
-| Agents | BRAIN policy evaluation and audit in development PR | Identity, scopes, provenance, approval expiry, executor revalidation, revocation and security testing |
+| Agents | BRAIN scoped identities, policy evaluation and audit in merged sandbox source | Operational identity provisioning, provenance review, approval expiry, executor revalidation, revocation and security testing |
 | Operations | Static deployment record and CI history | Runtime inventory, TLS, monitoring, quotas, recovery rehearsal, incident ownership |
 | Corporate and contractual | Intended separation only | Entity registry evidence, ownership, applicable authorizations, provider agreements and actual fund-flow assessment |
 

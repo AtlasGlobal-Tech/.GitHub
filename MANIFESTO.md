@@ -18,7 +18,7 @@ AtlasCore is an AI-native software infrastructure for reliable operational data,
 | Product | Function | Current maturity |
 |---|---|---|
 | AtlasCore Engine | Deterministic orchestration and allocation journal | Sandbox BRL |
-| AtlasCore BRAIN | Streams, structured memory, policy decisions | Tested development PR, unmerged at baseline |
+| AtlasCore BRAIN | Streams, structured memory, policy decisions | Sandbox foundation merged, CI validated; runtime deployment pending |
 | AtlasWallet | Public-reference primitives, future network observation and external signing | Primitive library |
 | Checkout | Presentation of authorized sessions | Sandbox viewer |
 | Console | Private oversight and approval UX | Synthetic read-only demo; authentication and live integrations pending |

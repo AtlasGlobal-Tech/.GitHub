@@ -17,6 +17,6 @@ Start with the [manifesto](MANIFESTO.md), [partner and auditor review guide](AUD
 | [atlascore-docs](https://github.com/AtlasGlobal-Tech/atlascore-docs) | Architecture, decisions, schemas, delivery criteria and technical evidence |
 | .GitHub | Public institutional governance and organization profile |
 
-**Status:** development foundation. Payment engine is BRL sandbox only; BRAIN extension is pending merge; wallet network connectors and agent execution are not implemented. The roadmap is not a representation of live services, licensing, independent audit, or contractual partnership.
+**Status:** development foundation. Payment engine is BRL sandbox only; BRAIN foundation is merged and CI-validated in the sandbox source; wallet network connectors and agent execution are not implemented. The roadmap is not a representation of live services, licensing, independent audit, or contractual partnership.
 
 Historical reconstruction documents are retained as evidence of the original baseline. Where they conflict with architecture 1.0, use the current manifesto and ratified decisions in atlascore-docs. Private links require access. See [security](SECURITY.md) and [contributing](CONTRIBUTING.md).
