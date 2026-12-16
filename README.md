@@ -20,3 +20,8 @@ Start with the [manifesto](MANIFESTO.md), [partner and auditor review guide](AUD
 **Status:** development foundation. Payment engine is BRL sandbox only; BRAIN foundation is merged and CI-validated in the sandbox source; wallet network connectors and agent execution are not implemented. The roadmap is not a representation of live services, licensing, independent audit, or contractual partnership.
 
 Historical reconstruction documents are retained as evidence of the original baseline. Where they conflict with architecture 1.0, use the current manifesto and ratified decisions in atlascore-docs. Private links require access. See [security](SECURITY.md) and [contributing](CONTRIBUTING.md).
+
+## Product strategy V2.0 — 16 December 2026
+[Technology and service portfolio](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/strategy/VISION.md) · [Wallet infrastructure evaluation](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/architecture/WALLET-INFRASTRUCTURE.md) · [Partner diligence and operating model](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/strategy/LEGAL-OPERATING-MODEL.md).
+
+AtlasCore.Digital is the institutional presentation. Engine, BRAIN and private Console form the technology core. AtlasWallet and DePix.Center are specialist product directions; independent commercial applications integrate through scoped contracts. Liquid is the initial wallet evaluation target. No prospective partner relationship, custody, regulatory authorization or live operation is implied.

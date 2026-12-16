@@ -29,3 +29,6 @@ The organization maintains technology and public documentation. Client applicati
 
 ## Audit approach
 For any claimed capability, ask for a revision, test results, environment, scoped permissions, release authorization and accountable owner. Design documents are not independent assurance. Private evidence must be shared through authorized channels, never placed in public repositories. Review [governance](docs/GOVERNANCE.md), [roadmap](docs/ROADMAP.md), [security disclosure](SECURITY.md) and the [technical Bible](https://github.com/AtlasGlobal-Tech/atlascore-docs).
+
+## Strategic product direction — V2.0
+Our focus is reusable infrastructure for payments, owner-controlled digital assets, agent-assisted commerce and trusted data flows. The wallet and ramp services are development targets, with separate responsibilities for operators and counterparties. See the [canonical product strategy](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/strategy/VISION.md) and [operating model](https://github.com/AtlasGlobal-Tech/atlascore-docs/blob/main/strategy/LEGAL-OPERATING-MODEL.md). The public manifesto is not a substitute for current corporate records, private KYB, contractual eligibility or a release approval.
